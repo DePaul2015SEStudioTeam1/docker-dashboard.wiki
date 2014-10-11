@@ -1,9 +1,5 @@
-## Based On
-Our backlog labeling is based on suggestions in the following article:
-http://www.stateofcode.com/2013/06/using-github-issues-effectively/
-
 ## Synopsis
-We have three labels for each issue. First label is the component second label is severity and third is life cycle. Only severity labels have colors to make them easily visible. All other labels are blue.
+We have two labels for each issue initially. First label is the component second label is severity. Third label is used once issue is ready for testing. At this stage issue is marked as "Deployed". This signifies to QA that issues is ready to be tested. Severity labels have distinct colors to make them easily visible. These colors range from red to green...most sever to least respectively. Component labels are blue and life cycle methods are purple.
 
 ### Severity Labels
 Severity label: these labels have colors to make them visually identifiable. It’s important to not have too many of these, to make the choice easy, here are some suggestions:
@@ -23,4 +19,8 @@ Issue life cycle labels: these labels are used to mark tickets as they go throug
 * Once developer is done with the ticket and code is checked in they will mark issue as "Deployed"
 * When ticket is picked up from "Deployed" for testing it will be marked as "Testing"
 * QA will have two additional labels: "Done" and "Reopen" If testing is completed successfully, issue will be tagged as "Done". If issue fails, it will be tagged as "Reopen" and returned for further development work. 
-* color: blue
+* color: purple
+
+## Based On
+Our backlog labeling is based on suggestions in the following article:
+http://www.stateofcode.com/2013/06/using-github-issues-effectively/
