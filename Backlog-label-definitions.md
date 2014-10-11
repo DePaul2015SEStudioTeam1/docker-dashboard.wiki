@@ -1,5 +1,5 @@
 ## Summary
-We have two labels for each issue initially. First label is the component second label is severity. Third label is used once issue is ready for testing. At this stage issue is marked as "Deployed". This signifies to QA that issues is ready to be tested. Severity labels have distinct colors to make them easily visible. These colors range from red to green...most sever to least respectively. Component labels are blue and life cycle methods are purple.
+We have two labels for each issue initially. First label is the component label and second label is severity. Third label is used once issue is ready for testing. At this stage issue is marked as "Deployed". Label "Deployed" has two meanings. First it marks an issue that has been deployed to the integration environment. Second, it signifies to QA that the issue is ready for testing. Severity labels have distinct colors to make them easily visible. These colors range from red to green: most severe to least respectively. Component labels are blue and life cycle methods are purple.
 
 ### Severity Labels
 Severity label: these labels have colors to make them visually identifiable. It’s important to not have too many of these, to make the choice easy, here are some suggestions:
