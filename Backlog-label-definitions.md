@@ -1,4 +1,4 @@
-## Synopsis
+## Summary
 We have two labels for each issue initially. First label is the component second label is severity. Third label is used once issue is ready for testing. At this stage issue is marked as "Deployed". This signifies to QA that issues is ready to be tested. Severity labels have distinct colors to make them easily visible. These colors range from red to green...most sever to least respectively. Component labels are blue and life cycle methods are purple.
 
 ### Severity Labels
@@ -21,6 +21,6 @@ Issue life cycle labels: these labels are used to mark tickets as they go throug
 * QA will have two additional labels: "Done" and "Reopen" If testing is completed successfully, issue will be tagged as "Done". If issue fails, it will be tagged as "Reopen" and returned for further development work. 
 * color: purple
 
-## Based On
+## Source
 Our backlog labeling is based on suggestions in the following article:
 http://www.stateofcode.com/2013/06/using-github-issues-effectively/
