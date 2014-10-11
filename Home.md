@@ -31,3 +31,41 @@
 <td>Manager/Developer</td>
 </tr>
 </table>
+
+## Technology
+<table>
+<tr>
+<th>Module</th>
+<th>Technology</th>
+<th>Type</th>
+</tr>
+<tr>
+<td>Dashboard</td>
+<td>NodeJS</td>
+<td>User Interface</td>
+</tr>
+
+<tr>
+<td>Deployer</td>
+<td>Java</td>
+<td>Service</td>
+</tr>
+
+<tr>
+<td>Maestro</td>
+<td>Java</td>
+<td>Service</td>
+</tr>
+
+<tr>
+<td>Agent</td>
+<td>Java</td>
+<td>(?)</td>
+</tr>
+
+<tr>
+<td>Operations Data Store</td>
+<td>MySQL</td>
+<td>Data store</td>
+</tr>
+</table>
