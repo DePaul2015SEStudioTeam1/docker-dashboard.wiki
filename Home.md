@@ -44,28 +44,19 @@
 <td>NodeJS</td>
 <td>User Interface</td>
 </tr>
-
 <tr>
 <td>Deployer</td>
 <td>Java</td>
 <td>Service</td>
 </tr>
-
 <tr>
 <td>Maestro</td>
 <td>Java</td>
 <td>Service</td>
 </tr>
-
 <tr>
 <td>Agent</td>
 <td>Java</td>
 <td>(?)</td>
-</tr>
-
-<tr>
-<td>Operations Data Store</td>
-<td>MySQL</td>
-<td>Data store</td>
 </tr>
 </table>
