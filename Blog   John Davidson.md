@@ -8,16 +8,25 @@ The flow of creating the dockerized components will look like this:
 
 Host steps:
 1. deployer-host builds a dockerized image from a Dockerfile (blueprint file) that's on the host machine. (IN PLACE)
+
 2. deployer-host pushes that newly built docker image to the docker registry (currently just on hub.docker.com) (IN PROGRESS)
+
 3. deployer-host can now send messages to the clients as needed. (IN PROGRESS)
+
 
 Client steps:
 1. deployer-client can search for an image in its configured registry somewhere on the cloud (IN PLACE)
+
 2. deployer-client can pull down a docker image from the registry (IN PLACE)
+
 3. deployer-client can build a container from the image (IN PLACE)
+
 4. deployer-client can start and stop a container that has been built (IN PLACE)
+
 5. deployer-client can remove any containers or images it has locally (IN PLACE)
+
 6. deployer-client can receive the messages from it's host to tell it to do these things as the maintainer requests, and can send confirmation messages back to the deployer-host (IN PROGRESS)
+
 
 Our group also decided to extract out each separate component and put it in its own repository in Github, so I made two new repositories for our group: deployer-client and deployer-host. I also made a general powerpoint to go over for our presentation today (monday 10/27) to talk about the structure of our project, what's in place right now, and what we need to put in place in the future.
 
