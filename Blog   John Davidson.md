@@ -1,3 +1,26 @@
+**Week 6: 10/21 - 10/27**
+
+This week, I began to break ground on implementing the Deployer for our project. Speaking of the project, we decided on a name: Armada, representing a figurative fleet of ships that will transport, protect, maintain, and watch over the containers that you deploy.
+
+For the Deployer, I decided to implement the docker-java API open source project, which translates docker's restful API into a Java library API. Upon diving into the code of the API, it seemed to me like the best solution would be to have 2 components to the deployer: a deployer client, which runs locally on a server and controls the containers and images on that given server, and a deployer host which runs on a separate server and controls all the deployer clients. There is a one-to-many relationship between the deployer host and the deployer client - one host will control the actions of many clients in a distributed fashion. This will allow us to logically separate out groups of clients in the future, and to add scalability logic. I'm thinking of renaming this component to Puppetmaster or something along those lines, since it controls all the different "client" agents. 
+
+The flow of creating the dockerized components will look like this:
+
+Host steps:
+1. deployer-host builds a dockerized image from a Dockerfile (blueprint file) that's on the host machine. (IN PLACE)
+2. deployer-host pushes that newly built docker image to the docker registry (currently just on hub.docker.com) (IN PROGRESS)
+3. deployer-host can now send messages to the clients as needed. (IN PROGRESS)
+
+Client steps:
+1. deployer-client can search for an image in its configured registry somewhere on the cloud (IN PLACE)
+2. deployer-client can pull down a docker image from the registry (IN PLACE)
+3. deployer-client can build a container from the image (IN PLACE)
+4. deployer-client can start and stop a container that has been built (IN PLACE)
+5. deployer-client can remove any containers or images it has locally (IN PLACE)
+6. deployer-client can receive the messages from it's host to tell it to do these things as the maintainer requests, and can send confirmation messages back to the deployer-host (IN PROGRESS)
+
+Our group also decided to extract out each separate component and put it in its own repository in Github, so I made two new repositories for our group: deployer-client and deployer-host. I also made a general powerpoint to go over for our presentation today (monday 10/27) to talk about the structure of our project, what's in place right now, and what we need to put in place in the future.
+
 **Week 5: 10/14 - 10/20**
 
 I went through a lot of research and simple iterations this past week and have been juggling around what is necessary for this component to work. Sorry I don't have any code up on github yet but a lot of it has been trying to do some discovery work of what solution actually fits our needs realistically.
