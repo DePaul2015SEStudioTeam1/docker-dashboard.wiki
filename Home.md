@@ -1,4 +1,4 @@
-## Team members:
+## Team members
 <table>
 <tr>
 <th>Name</th>
@@ -58,5 +58,34 @@
 <td>Agent</td>
 <td>Java</td>
 <td>(?)</td>
+</tr>
+</table>
+
+## Development tools
+<table>
+<tr>
+<th>Tool</th>
+<th>Location</th>
+<th>Description</th>
+</tr>
+<tr>
+<td>JDK</td>
+<td>Java 7</td>
+<td></td>
+</tr>
+<tr>
+<td>Maven</td>
+<td>2.0+</td>
+<td>Dependency management</td>
+</tr>
+<tr>
+<td>Jenkins</td>
+<td>http://jenkins:8082/</td>
+<td>Continuous integration</td>
+</tr>
+<tr>
+<td>Nexus</td>
+<td>http://nexus:8081/nexus</td>
+<td>Repository manager</td>
 </tr>
 </table>
