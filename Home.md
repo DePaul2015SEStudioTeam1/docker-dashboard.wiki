@@ -32,7 +32,7 @@
 </tr>
 </table>
 
-## Technology
+## Components
 <table>
 <tr>
 <th>Module</th>
@@ -87,5 +87,10 @@
 <td>Nexus</td>
 <td>http://nexus:8081/nexus</td>
 <td>Repository manager</td>
+</tr>
+<tr>
+<td>Tomcat 7</td>
+<td>http://tomcat:9090/</td>
+<td>Used to deploy demo-ready code</td>
 </tr>
 </table>
