@@ -30,7 +30,7 @@ Client steps:
 
 Our group also decided to extract out each separate component and put it in its own repository in Github, so I made two new repositories for our group: deployer-client and deployer-host. I also made a general powerpoint to go over for our presentation today (monday 10/27) to talk about the structure of our project, what's in place right now, and what we need to put in place in the future.
 
-**Week 5: 10/14 - 10/20**
+# **Week 5: 10/14 - 10/20**
 
 I went through a lot of research and simple iterations this past week and have been juggling around what is necessary for this component to work. Sorry I don't have any code up on github yet but a lot of it has been trying to do some discovery work of what solution actually fits our needs realistically.
 
@@ -66,7 +66,7 @@ TL;DR
     If possible, I want to look back into Citadel and maybe just use that tool under the hood to control all deployment management.
 
 
-**Week 4: 10/06 - 10/13**
+# **Week 4: 10/06 - 10/13**
 
 This past week, we've divided up different roles and responsibilities related to the project. I'm the technical lead/architect for now, and have been responsible for shaping how we want our project to function on a technical level in terms of the service we're trying to provide - an open source, easy-to-use Docker-based service for application monitoring and deployment.
 
