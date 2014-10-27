@@ -1,4 +1,4 @@
-**Week 6: 10/21 - 10/27**
+# **Week 6: 10/21 - 10/27**
 
 This week, I began to break ground on implementing the Deployer for our project. Speaking of the project, we decided on a name: Armada, representing a figurative fleet of ships that will transport, protect, maintain, and watch over the containers that you deploy.
 
