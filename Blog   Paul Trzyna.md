@@ -32,3 +32,9 @@ On the development front. I have the operations-service working. Service can acc
 On the project management front; I noticed that I am not communicating my intents well with the team. This is something I'm working on and hope to improve very soon. There is a knowledge gap between different members of the team. Some of us have worked in the industry for a while and are familiar with the development lifecycle and various bedrock technologies, such as continuous integration, while others are new to these. This is understandable and will need to be addressed. I'm working on a set of wiki pages that will give guidelines on how various tools should be used. I'm also outlining and refining requirements. 
 
 My plan is to discuss the development process with the team and give them a refresher on the frameworks and tools we are using. The development process, the way it is now is lacking. It's ad hoc and is not sustainable in the long run. I need to work on organising the development process and getting the team to buy into it, otherwise the project might not succeed.
+
+## 11-02-2014 - Week 7
+In the past week I worked on developing a RESTful interface that can be used by the dashboard to retrieve information from the operations database. These RESTful APIs will allow the dashboard to retrieve information that will be used to display gauges, graphs and other visual components populated with data collected from distributed containers.
+
+As part of helping the team learn about the development process I created a wiki with useful links. This wiki provides links to tutorials as well as explanations of the tools we are using. This page will grow over time as we introduce more tools and libraries.
+
