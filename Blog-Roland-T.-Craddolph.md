@@ -10,3 +10,8 @@ Last week, I provided a URL to the Java, java-ws, information to provide sample 
 I was assigned with two tasks for this coming week for our project.  The first is to create a template to layout our testing plan for QA and to ensure our product is working as expected.  This template will describe the product we are building and the tasks it will accomplish.  After that this document, will describe to the reader how our product will be tested by the development team and by the QA person.  
 
 My second task was to look for a framework or source code we could build off of using Node.js.  I found two examples, [Real TIme Web Analytics with Node.js and Socket.IO](http://coenraets.org/blog/2012/10/real-time-web-analytics-with-node-js-and-socket-io/), and [Build Real TIme Team Dashboard](http://www.creativebloq.com/web-design/build-real-time-team-dashboard-app-part-one-10134754).  The first site I like other than I was able to get to the source code right away, is that it is easy to follow and easier to build off of.  The latter of the two, shows a reader how to implement RESTful services and JSON to update the dashboard with.  This functionality is key to our project and I am hoping I can finish setting up my code and checking everything into Github tonight or tomorrow during lunch.
+
+## Week 6
+
+## Week 7
+We had our presentation and it was successful.  It started off a bit rough, but it was ended well.  I was able to demonstrate the UI for Armada that I have built using node.js, express, bootstrap, jquery, and datatables.  It is not complete, but I should be to complete it this week.
