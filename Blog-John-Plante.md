@@ -16,3 +16,25 @@ For now, rather than accepting logs, we’re just setting the overall program up
 Next, I began working on the basics of the Spring framework. The tutorial I found offered an option of simply downloading their example or going through it step by step. It used build automation software called Gradle, so I began by going through a quick Gradle tutorial. I had a bit of trouble there, simply because the instructions were a bit vague in some places, leaving room for error. However, I was able to figure it all out with a bit of experimentation. The Spring tutorial I used was pretty straightforward, and ended up being very useful in what I built.
 
 Once I had a sense of the Spring framework, it was actually fairly simple to create the basic application I needed. At the moment, the Maestro essentially just sits and waits to be contacted. Once a message comes in, it is broken down into a series of request parameters which are then forwarded on via HTTP request. Right now, it is simply working by putting the parameters in the URL, which are returned via the browser window. We are still deciding exactly what the database schema will be, but once that is determined, the application will be modified to send the data to the database instead. That should be done in class tomorrow night, and we can probably get the Maestro to populate the database while we meet.
+
+
+# Blog Post 3
+This we got all of the individual pieces up and running and prepared for our week 7 presentation. My primary responsibility is for the piece that receives the log files from the agents, which monitor the different containers. This had been referred to previously as the Maestro, but we may change that since it has a somewhat less central role than when it was originally conceived.
+
+To facilitate the easy transfer of data from one component to another, we decided to use the Spring framework. That was something not many of the group members had experience with, so Paul took the lead on that. He made an API and component that takes the parsed logs and loads them into the database. Once those pieces were made, he let Deonte and I know, so we knew what would have to be sent on in the earlier steps.
+
+I had worked with beans a bit previously, but had some trouble because I wasn’t expecting the amount of work that Spring does behind the scenes. So, I had a couple of earlier drafts that were not quite working. At that point I contacted Paul, and he walked me through what I was missing. It was mainly a few tweaks to the different XML files.
+
+Once that was up and running there was not much more to be done at this stage, other than a quick meeting with the group about the presentation to the professor.
+
+
+# Blog Post 4
+This week, we presented our current progress to the professor. Almost all of the individual components work, but aren’t completely connected together. So we demonstrated in pieces and explained some of our code.
+
+Aside from that, we spent a lot of the class time on Monday talking about next steps. We are definitely hoping to have a basic version of this whole thing up and running by the end of the quarter to present to the class. That is one of our immediate objectives. We also started talking about what we wanted to do with the individual components. Everyone has pretty specific areas of responsibility at this point, so we all talked a little about how we would like to develop our pieces. 
+
+My portion of the project involves receiving log information from agents running alongside various containers. So I am mainly concerned with trying to process that information as quickly and efficiently as possible. I am also concerned that any solution implemented here should be scalable. Some of the more basic thoughts we had on processing the logs was to remove some of the duplicated messages. For example, if a log contains multiple identical exceptions in a row, it could be sent once with a count of how many times it occurred. 
+
+I also suggested the possibility of more than one pieces actually doing this processing. I had recently attended a Meetup about a framework called Finagle that is used for remote procedure calls in distributed concurrent environments. I’ve spent some time trying to read more about Finagle and trying to familiarize myself with how it works. I am still somewhat conflicted about it, whether this will be truly useful, or just an additional layer of complication. I emailed about it during the week, and plan on seeing what the rest of the group has to say in person.
+
+The other thing I looked at was Logstash, which is a tool for managing logs. This was something Deonte was going to take a look at as well, as a potentially useful tool for the agents to use when first getting the data. It is specifically designed for collecting and moving log data, though, so it may be perfect for what we are doing.
