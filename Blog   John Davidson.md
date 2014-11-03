@@ -1,3 +1,11 @@
+# **Week 7: 10/28 - 11/03**
+
+This week I continued to work on the Deployer Host and Deployer Client. I troubleshooted pushing the image to our remote docker registry for a while but was having trouble providing certification and authentication due to my docker java api being out of date and not finding an easy way to update the dependency. After going full circle I decided that we should not focus on this aspect of the deployer host. Realistically actually, the docker image will be pushed to a registry probably through a continuous integration service that the user presumably already uses. If we just assume that the image already exists on the registry, this makes our immediate work much easier. It makes sense in the grand scheme of things, since our project is more about setting up existing images and monitoring them as they run as-is.
+
+I also tried to expand the deployer client a bit by adding a building factory that keeps track of all the existing images and containers, allowing easier tearing down and starting/stopping of all images or containers. This could be especially useful if a server shuts down and needs to restart everything that was up beforehand.
+
+This week in class I plan on discussing implementing RPC calls between the deployer components using the opearations service paul is working on. Hopefully we can implement this in class, and then we can discuss controlling all of this through the front end service. Presumably this will go through the operations service as well, routing calls in a standard format between the deployer and the front end dashboard. I'd like to get this up and running next week, as well as implement a better way to control mass stopping and starting of containers and prototype this running with the agent service as a part of it.
+
 # **Week 6: 10/21 - 10/27**
 
 This week, I began to break ground on implementing the Deployer for our project. Speaking of the project, we decided on a name: Armada, representing a figurative fleet of ships that will transport, protect, maintain, and watch over the containers that you deploy.
