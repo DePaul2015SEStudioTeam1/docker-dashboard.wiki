@@ -15,3 +15,6 @@ My second task was to look for a framework or source code we could build off of 
 
 ## Week 7
 We had our presentation and it was successful.  It started off a bit rough, but it was ended well.  I was able to demonstrate the UI for Armada that I have built using node.js, express, bootstrap, jquery, and datatables.  It is not complete, but I should be to complete it this week.
+
+## Week 8
+I am working on the Operations Service to expose REST services to Maestro/Armada to pull in data to from the Operational database.  I have completed the coding, but I am going to complete my unit tests.  As for the Master Test Plan, I will load it back to our group project and have everyone update it so we all agree to our full implementation testing.
