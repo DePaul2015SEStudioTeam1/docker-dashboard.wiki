@@ -18,3 +18,6 @@ We had our presentation and it was successful.  It started off a bit rough, but 
 
 ## Week 8
 I am working on the Operations Service to expose REST services to Maestro/Armada to pull in data to from the Operational database.  I have completed the coding, but I am going to complete my unit tests.  As for the Master Test Plan, I will load it back to our group project and have everyone update it so we all agree to our full implementation testing.
+
+## Week 9
+I am making progress on the Armada dashboard.  This past week I have been working on node.js, datatable (jquery plugin), jquery, and REST.  To make a REST call is pretty simple, but I am trying to do it in node.js.  I will have to work with Paul this week to move the dashboard out of Tomcat so it can run on its own.
