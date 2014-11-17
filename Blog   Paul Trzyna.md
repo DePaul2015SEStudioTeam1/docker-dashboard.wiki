@@ -53,3 +53,5 @@ We should consider refactoring it into a single, monolithic application that exp
 Our application would be packaged in a jar file that can be easily executed on any JVM without a need to set up databases, java containers or any of the other infrastructure we currently have. Logstach uses a jetty server, which is deployed as part of the application. It provides the user interface that can be accessed from anywhere on the network. Updates of Logstache are extremely easy, all users need to do is to replace the old jar with a newer one. I believe that this is something that we should emulate in our own project. 
 
 Next week we are planning on deploying several agents on different services and having them report stats to the dashboard. We are also going to discuss refactoring our application into a single, standalone jar that can be deployed anywhere with ease.
+
+## 11-16-2014 - Week 9
