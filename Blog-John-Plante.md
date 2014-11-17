@@ -48,3 +48,9 @@ At first, I made the mistake of trying to get the whole thing running on an Ubun
 Once I got that straightened out, I started going through the Logstash tutorial, and later through other written material and videos online. The biggest challenge was figuring out how best to have Logstash send its output to a MySQL database. After a lot of searching, including a response to a similar question from one of the Logstash developers, I think the best way will be to use the pipe output populate the database. Since then, I’ve been reading up on exactly how that works since I have never done it before.
 
 My next goal is to actually get that up and running in my local environment. I am not sure we will want to add it before we present to the class at the end of the quarter, since it may complicate things with already-running components of our project. I will discuss that with the rest of the group and see how we want to proceed.
+
+
+# Blog Post 6
+During our meeting last week, we decided that our main focus for the rest of the quarter should be finishing the basic functionality of the project and working on the presentation. My area of responsibility is pretty simple at the moment, so it is up and running. However, for the presentation we decided that each piece should output something, to demonstrate that it is actually running. During our meeting we talked about a few ways to do that, and settled on the idea of using Log4J.
+
+So, I read a bit about Log4j and implemented it in my portion of the project. Tomorrow, I will work with the group to iron out any problems with it and come to some agreement on exactly what we want the output to be. From there, other group members should pretty much be able to just reuse the same couple of lines of code anywhere else that we want to show what is happening under the hood.
