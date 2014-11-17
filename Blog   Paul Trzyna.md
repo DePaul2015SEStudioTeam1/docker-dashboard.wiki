@@ -55,5 +55,5 @@ Our application would be packaged in a jar file that can be easily executed on a
 Next week we are planning on deploying several agents on different services and having them report stats to the dashboard. We are also going to discuss refactoring our application into a single, standalone jar that can be deployed anywhere with ease.
 
 ## 11-16-2014 - Week 9
-During this week I worked with other team members in order to get all the components talking to each other. Maestro-service is working with the operations-service. We are able to have agents write information to the db. Dashboard is using and displaying information from the Restful service provided by the operations-service component. We are making good progress towards a demisable software application.
+During this week I worked with my other team members on getting all the components talking to each other. Maestro-service is working with the operations-service. We are able to have agents write information to the database. Dashboard is using and displaying information from the RESTful service provided by the operations-service component. We are making good progress towards a dem0-able software application.
 
