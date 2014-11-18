@@ -1,3 +1,9 @@
+# **Week 9: 11/11 - 11/17**
+
+This week I focused on the Deployer Client component. I added jax-ws functionality for the client to act as a java web service and accept RPC to call the API that manages the docker containers. A lot of the work behind this was just reading about the best way to set the service up, as well as integrating into spring without problems. 
+
+In the end, after a week with toiling with it, I have a groundwork for how the web service SHOULD look, but might refactor it in the coming week as I'm experiencing build problems when I try to manage my Spring Beans. I've begun looking into implementing a direct web socket and thread pool for now, implementing the most basic form of web communication just to proof-of-concept run this for the end of quarter presentation. I would like to also write a quick script or main method that kicks off an integration test to deploy a container with our agent within it and use that to start running the presentation.
+
 # **Week 8: 10/29 - 11/10**
 
 This week, I worked on implementing the operations service inside of the deployer host, as well as setting up an api that the deployer host will talk with the deployer client through. Over the past week as a team we have decided to utilize a central RPC component that will control communication between components. We have also decided to try and consolidate as many components as we can to a single box. It might not be within our scope over the next few weeks, but we'd ideally like a single box that has the Dashboard, database, log collector, deployer host, and operations services on. Then, each server that's running our comoponents will have the deployer client and agent running on them, keeping track of logging information for the containers and receiving deployment commands.
