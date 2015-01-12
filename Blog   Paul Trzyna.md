@@ -64,3 +64,10 @@ As an experiment with Jetty, I created a new project and worked out how to integ
 After I overcame these obstacles I started configuring the server. Unfortunately I will have to do more extensive research. It appears that the server at startup creates and deploys an exploded war file instead of executing our application from the jar and using files from the class path. This would be the ideal situation. It would make application deployment very easy and upgrades could be achieved by simply replacing the jar file. This is something that I will be investigating further.
 
 Next steps on Monday are to integrate the deployment client and host in order to show that we can deploy docker containers. Aside from that we will work out the steps of the demo and we will discuss the test plan and the most optimal way to demonstrate that our software is working.
+
+# WINTER
+
+## 1-11-2015 - Week 1
+During week one our main focus was to review the current state of our project. We discussed the architecture and the user interface. We brainstormed ideas for the dashboard display and discussed new technologies that we might want to leverage in our project. We created a few rough mockups of what we wanted the application to look like and discussed how we wanted the application to behave. Roland was in charge of turning our rough ideas into screen mockups. We also settled on a preliminary roadmap and a timeline. We talked about the deliverables and when we should have them ready.
+
+My main focus this week was to refactor the code base into a single project. I combined the operations-service, maestro-service and the dashboard into a single git repository. I cleaned up the code and made sure that it compiled. I also worked with John Plante on figuring out how to incorporate Jetty into our project. Jetty is
