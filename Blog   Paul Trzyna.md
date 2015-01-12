@@ -1,3 +1,5 @@
+# FALL
+
 ## 10-12-2014 - Week 4
 During week four our team defined the scope of the project. We selected team roles. We also made some progress on outlining the design and architecture of the program. My team decided on the technologies that will be used for the prototype. We also chose github as the central code repository. 
 
