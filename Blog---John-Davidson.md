@@ -1,3 +1,25 @@
+# **Q2 Week 2: 1/13 - 1/19**
+
+For this week, I helped direct the group towards the future of our Agent, and how to implement cAdvisor correctly.
+
+In class, I thoroughly discussed the possibilities and power that cAdvisor gives us for docker log collection, while at the same time discussing where it falls short. We decided to utilize it, going down the route of retrofitting our agent to grab the timestamped JSON logs from cAdvisor locally, and sending them to Maestro/log collector in the same pipeline from before. 
+
+In terms of development, I worked on organizing the parts of the Agent that will continue to do what the Agent did. I looked into the operations service of Paul's and worked on trying to get messages to pass from some service to the Agent, now running with the Deployment component. I was having problems, so I'll bring that up in class today and discuss how we can set up this backwards pipeline to allow the dashboard to send commands to our Agent for container management. I also worked on concepting how the Agent can get a list of running processes within each container, utilizing "docker top". I also compiled together a simple script that can deploy cAdvisor on a host box, and will work on integrating that script in with the Agent.
+
+I plan on continuing to work with Deonte to make sure our Agent parses the JSON from cAdvisor correctly, and working on utilizing timestamped data in the database for better statistics. I'll also focus on how long we should keep the timestamped data for, and implementing some sort of toggle in the dashboard and working that into the operations service.
+
+# **Q2 Week 1: 1/5 - 1/12**
+
+This week, I focused on prototyping the best way to condense our "Agent" and our "deployer". Fundamentally, I want to pull out the agent from having to run in each container, and have it run in it's own container outside of the rest of the containers running locally. Then, it can amass statistics from all the containers at once, and gather more accurate metrics to send to our log collection service. 
+
+Part of this goal was discovering if there are tools already out there that can help us in our quest. I primarily looked into cAdvisor, an open source application built in Golang by engineers at Google that does exactly what we need - get all kinds of statistical info from containers. Setting it up in its own container, I found that it can also present a webpage locally that someone can access on the machine it's running on and see the logs it's reading. Those logs can also be accessed RESTfully and presented in JSON. 
+
+I also found that we could extend cAdvisor to log directly to InfluxDB, an open source database that was built especially for timeseries data and log collection. Influx can be queried directly from a javascript API, completely erasing our need for an operations service if we went that route.
+
+I'm morally conflicted because of this. For the nature of learning to develop something and make our own solution, I think I'm leaning towards keeping our operations services and log collection services to show what we've done in the past, and I'm leaning towards keeping our Agent and Deployer as well. If I were building this myself right now, however, I'd probalby go the InfluxDB/cAdvisor route.
+
+Other than that, I worked on consolidating the Agent and the deployer into the same project, laying the groud for integrating the Docker-java API into the agent so it can get all container information at once rather than utilizing sigar to get information about the computer hardware. This week, I aim to help Deonte with this, and perhaps consider gutting this component and utilizing cAdvisor. It might be easier, honestly. In that case, I'll work with Deonte and other group members to build a service to parse the JSON if we won't use Influx DB.
+
 # **Week 9: 11/11 - 11/17**
 
 This week I focused on the Deployer Client component. I added jax-ws functionality for the client to act as a java web service and accept RPC to call the API that manages the docker containers. A lot of the work behind this was just reading about the best way to set the service up, as well as integrating into spring without problems. 
