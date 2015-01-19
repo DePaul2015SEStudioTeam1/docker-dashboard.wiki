@@ -21,3 +21,16 @@ I am working on the Operations Service to expose REST services to Maestro/Armada
 
 ## Week 9
 I am making progress on the Armada dashboard.  This past week I have been working on node.js, datatable (jquery plugin), jquery, and REST.  To make a REST call is pretty simple, but I am trying to do it in node.js.  I will have to work with Paul this week to move the dashboard out of Tomcat so it can run on its own.
+
+#SE591 - Winter Quarter
+
+##Week 2
+
+I completed the mockups and the team agreed to go from there.  What I have done this week
+is implement the screens to look like the mockups minus the pop-ups and actions that
+happen when you click on a link.  I will let someone else do that or do it this week as I
+complete the other UI tasks.
+
+Last Week: UI updates
+This Week: Complete/Support final UI changes; UI Test Cases with Badboy
+Impediments: N/A
