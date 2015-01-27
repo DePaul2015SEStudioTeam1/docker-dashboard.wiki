@@ -1,3 +1,11 @@
+# **Q2 Week 3: 1/20 - 1/26**
+
+This week, I primarily worked on settin up the new schema for tracking individual logs from a Container, and adding the models for it in Armada. I worked on coming up with the bare minimum schema for representing a "Container" (tweaking what we had before), and a "ContainerLog", a new table that represents an timestamped snapshot of the stats of a specific container at a point in time. The idea is that we can have a large database of these logs, and we can provide an API on top of it that allows you to pull out specific info, like "averageCpuUsage(ContainerId)", "returnListOfLogs(ContainerId)", etc, so we can start creating graphs and lists of logs over time.
+
+I worked on implementing the Hibernate model for this new object, and providing the API for storage in our db. What's next to-do here is to expand upon our operations API to provide those retrieval commands that the front end will use.
+
+I also wrapped up our Agent as a deployable jetty-ized jar, that runs as its own webserver. This will allow us to set up RPC communictation next between the Agent and Armada, which provides deployment commands to be executed and utilize the docker-java framework I wrote a class for inside the Agent. I plan on working more on this this upcoming week and discuss the new "AgentAPI" we will specify for commands to pass between the components. I've also been guiding the direction Deonte is taking with parsing JSON from cAdvisor so we can hook up the Agent to Armada this upcoming week and provide integration tests to aggregate data over time in a simulated environment, which we can hopefully show off to the professor in the next week.
+
 # **Q2 Week 2: 1/13 - 1/19**
 
 For this week, I helped direct the group towards the future of our Agent, and how to implement cAdvisor correctly.
