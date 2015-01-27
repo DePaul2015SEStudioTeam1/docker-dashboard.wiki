@@ -34,3 +34,11 @@ complete the other UI tasks.
 Last Week: UI updates
 This Week: Complete/Support final UI changes; UI Test Cases with Badboy
 Impediments: N/A
+
+##Week 3
+I have completed the dashboard and all components minus any interactions due to lack of data and not having complete requirements for them right now.  Once the full team, including myself, all agree on what the dashboard needs to do, it will be completed.  TO make it easier on myself, John Plante and possibly Paul will work on tasks for the UI.
+
+Outside of UI development, I am reviewing Open Source Licenses due to my experience on the Open Source Review Committee for my job.  I hope to have chosen a license by the end of this week.
+
+Last Week: UI Updates
+This Week: Start on UI actions for admin(threshold) and Pick best choice license for group.
