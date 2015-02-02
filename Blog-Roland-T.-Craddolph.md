@@ -42,3 +42,6 @@ Outside of UI development, I am reviewing Open Source Licenses due to my experie
 
 Last Week: UI Updates
 This Week: Start on UI actions for admin(threshold) and Pick best choice license for group.
+
+##Week 4
+I have started and the database schema for the admin page and for the other pages as needed.  I will discuss this to the team Monday.  Once this is completed, I will finish the row highlighting and start on the details/logs section of the dashboard.
