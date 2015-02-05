@@ -1,6 +1,14 @@
+# **Q2 Week 4: 1/27 - 2/02**
+
+This week, I worked on refactoring some of the Agent code as well as structuring some unit tests for deployment. I also worked on tweaking the structure of what a Log Message should look like, as well as walking through with deonte for deciding what the Agent loop should look like when parsing the JSON data.
+
+I also worked with Paul to integrate the "Armada API" into the Armada project, which allows a common logging format from our Agents to armada, similar to how we had "Maestro" set up last quarter. Now, I worked on also blueprinting what the "Agent API" should look like, which will allow Armada to talk back to the agent for deployment commands.
+
+Next week, I plan on implementing this API, as well as helping structure an integration environment now that we have the Armada API in place.
+
 # **Q2 Week 3: 1/20 - 1/26**
 
-This week, I primarily worked on settin up the new schema for tracking individual logs from a Container, and adding the models for it in Armada. I worked on coming up with the bare minimum schema for representing a "Container" (tweaking what we had before), and a "ContainerLog", a new table that represents an timestamped snapshot of the stats of a specific container at a point in time. The idea is that we can have a large database of these logs, and we can provide an API on top of it that allows you to pull out specific info, like "averageCpuUsage(ContainerId)", "returnListOfLogs(ContainerId)", etc, so we can start creating graphs and lists of logs over time.
+This week, I primarily worked on setting up the new schema for tracking individual logs from a Container, and adding the models for it in Armada. I worked on coming up with the bare minimum schema for representing a "Container" (tweaking what we had before), and a "ContainerLog", a new table that represents an timestamped snapshot of the stats of a specific container at a point in time. The idea is that we can have a large database of these logs, and we can provide an API on top of it that allows you to pull out specific info, like "averageCpuUsage(ContainerId)", "returnListOfLogs(ContainerId)", etc, so we can start creating graphs and lists of logs over time.
 
 I worked on implementing the Hibernate model for this new object, and providing the API for storage in our db. What's next to-do here is to expand upon our operations API to provide those retrieval commands that the front end will use.
 
