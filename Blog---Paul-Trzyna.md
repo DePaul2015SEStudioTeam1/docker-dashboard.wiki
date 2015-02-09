@@ -106,3 +106,5 @@ Once I had this working I worked on securing Jenkins. Although last week I figur
 My next task was to start working on unit tests since we had a way to measure coverage. In order to properly test our DAOs and services, I decided to set up HSQLDB. HSQLDB is an in memory db that can be used to test hibernate code. Hibernate definition files are used to generate the db schema in memory. After that we can write unit tests that interact with this schema to verify that all the crud operations of DAO and all the business logic is working correctly. Both me and John P. have been hard at work creating tests. 
 
 Once our code coverage is up to the standards that we want it to be (~80% of lines covered) we will integrade Armada with the Agent and we hope to have the basic flow of sending a log from the agent to armada to the dashboard working.
+
+## 2-8-2015 - Week 5
