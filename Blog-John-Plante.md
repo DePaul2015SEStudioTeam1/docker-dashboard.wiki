@@ -112,3 +112,15 @@ In order to do that, I needed to run the project. After some recent changes I wa
 At that point I found that my first attempt missed the mark a bit. Instead of highlighting the background, I highlighted the text. Roland was making some other changes to the dashboard at the same time, so I let him go ahead, rather than working on a section of code that might completely disappear. Once Roland made his changes, all I had to do was change the word “color” to “background” and we got the desired result.
 
 It ended up being a useful experience, just in terms of the problem solving involved, and the need to practice good version control. It wasn’t anything disastrous, but it was a good way to see the pitfalls one needs to watch out for when working on a project where other people are making changes at the same time as you are.
+
+
+#Second Quarter Blog Post 8
+This week we are wrapping up the last of the development work, and trying to move on to the other nuts and bolts. So, I started looking at documentation. Our plan is to break the documentation into two pieces: Java docs for dealing with the specific API’s and an overall description of what the program does, and how each piece works. I volunteered to work on the latter.
+
+The first step was to look online for articles or information on how such documentation should be written. I think as a developer I am used to being able to look up a tutorial for everything. In this instance, help was not quite as forthcoming. Rather than the how-to guide I was looking for, I mainly found articles about the kinds of things people do wrong. Some were more helpful than others, but they at least helped me think about the problem.
+
+From there, I came up with a basic framework for what I am going to write. First, I will write the overview. This is not only a good place to start for me, but it should be at the beginning anyway. It would not do the reader much good to read about specific methods and classes without knowing what the program was actually for. Next I will go step by step, through all of the code. 
+
+One major advantage of the way this project is laid out, both logically, and the code itself, is that it very clearly flows from one step to another. So, it is very simple to step through the program by simply following the path of the data.
+
+Another great advantage of working on this piece of the project is that I will dig into each piece of the code. With five people working on the project, we very quickly broke off into sub-groups, working on different parts. I think this was the best way to get the project done, but it did deprive me of some depth of understanding in certain areas of our code. So, I am looking forward to really having to dissect exactly what is happening across the entire project.
